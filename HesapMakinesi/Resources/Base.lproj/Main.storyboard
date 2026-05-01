@@ -3,6 +3,7 @@
     <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
         <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24743"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
         <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
@@ -34,30 +35,50 @@
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Ngu-mD-8eB">
                                                 <rect key="frame" x="0.0" y="0.0" width="81.333333333333329" height="80.333333333333329"/>
                                                 <state key="normal" title="Button"/>
-                                                <buttonConfiguration key="configuration" style="filled" title="AC">
-                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="24"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="AC" cornerStyle="dynamic">
+                                                    <backgroundConfiguration key="background" cornerRadius="35"/>
+                                                    <fontDescription key="titleFontDescription" type="system" pointSize="40"/>
+                                                    <color key="baseBackgroundColor" name="Color3"/>
                                                 </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="clearTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="87f-Pv-g6O"/>
+                                                </connections>
                                             </button>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="dyX-Th-NjB">
                                                 <rect key="frame" x="93.333333333333343" y="0.0" width="81.333333333333343" height="80.333333333333329"/>
                                                 <state key="normal" title="Button"/>
-                                                <buttonConfiguration key="configuration" style="filled" title="+/-">
-                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="24"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="+/-" cornerStyle="dynamic">
+                                                    <backgroundConfiguration key="background" cornerRadius="35"/>
+                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="40"/>
+                                                    <color key="baseBackgroundColor" name="Color3"/>
                                                 </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="signTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="RuV-xR-610"/>
+                                                </connections>
                                             </button>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="sBh-jz-bDb">
                                                 <rect key="frame" x="186.66666666666666" y="0.0" width="80.999999999999972" height="80.333333333333329"/>
                                                 <state key="normal" title="Button"/>
-                                                <buttonConfiguration key="configuration" style="filled" title="%">
-                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="24"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="%" cornerStyle="dynamic">
+                                                    <backgroundConfiguration key="background" cornerRadius="35"/>
+                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="40"/>
+                                                    <color key="baseBackgroundColor" name="Color3"/>
                                                 </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="percentTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="UV2-ps-aKm"/>
+                                                </connections>
                                             </button>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="0RG-yx-Nas">
                                                 <rect key="frame" x="279.66666666666669" y="0.0" width="81.333333333333314" height="80.333333333333329"/>
                                                 <state key="normal" title="Button"/>
-                                                <buttonConfiguration key="configuration" style="filled" title="÷">
-                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="24"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="÷" cornerStyle="dynamic">
+                                                    <backgroundConfiguration key="background" cornerRadius="35"/>
+                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="48"/>
+                                                    <color key="baseBackgroundColor" name="Color2"/>
                                                 </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="operatorTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="nHB-qQ-UZD"/>
+                                                </connections>
                                             </button>
                                         </subviews>
                                         <constraints>
@@ -70,30 +91,50 @@
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="mxJ-Od-Q3p">
                                                 <rect key="frame" x="0.0" y="0.0" width="81.333333333333329" height="80.666666666666671"/>
                                                 <state key="normal" title="Button"/>
-                                                <buttonConfiguration key="configuration" style="filled" title="7">
-                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="24"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="7" cornerStyle="dynamic">
+                                                    <backgroundConfiguration key="background" cornerRadius="35"/>
+                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="40"/>
+                                                    <color key="baseBackgroundColor" name="Color1"/>
                                                 </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="numberTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="B8C-MT-cVt"/>
+                                                </connections>
                                             </button>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="uu7-ha-DsM">
                                                 <rect key="frame" x="93.333333333333343" y="0.0" width="81.333333333333343" height="80.666666666666671"/>
                                                 <state key="normal" title="Button"/>
-                                                <buttonConfiguration key="configuration" style="filled" title="8">
-                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="24"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="8" cornerStyle="dynamic">
+                                                    <backgroundConfiguration key="background" cornerRadius="35"/>
+                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="40"/>
+                                                    <color key="baseBackgroundColor" name="Color1"/>
                                                 </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="numberTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="c4Z-O1-mDB"/>
+                                                </connections>
                                             </button>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="eYn-hq-caL">
                                                 <rect key="frame" x="186.66666666666666" y="0.0" width="80.999999999999972" height="80.666666666666671"/>
                                                 <state key="normal" title="Button"/>
-                                                <buttonConfiguration key="configuration" style="filled" title="9">
-                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="24"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="9" cornerStyle="dynamic">
+                                                    <backgroundConfiguration key="background" cornerRadius="35"/>
+                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="40"/>
+                                                    <color key="baseBackgroundColor" name="Color1"/>
                                                 </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="numberTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="c6j-CK-oex"/>
+                                                </connections>
                                             </button>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="aaA-De-31X">
                                                 <rect key="frame" x="279.66666666666669" y="0.0" width="81.333333333333314" height="80.666666666666671"/>
                                                 <state key="normal" title="Button"/>
-                                                <buttonConfiguration key="configuration" style="filled" title="×">
-                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="24"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="×" cornerStyle="dynamic">
+                                                    <backgroundConfiguration key="background" cornerRadius="35"/>
+                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="48"/>
+                                                    <color key="baseBackgroundColor" name="Color2"/>
                                                 </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="operatorTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Vdb-74-TMQ"/>
+                                                </connections>
                                             </button>
                                         </subviews>
                                         <constraints>
@@ -106,30 +147,50 @@
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="pvU-bM-hiN">
                                                 <rect key="frame" x="0.0" y="0.0" width="81.333333333333329" height="80.666666666666671"/>
                                                 <state key="normal" title="Button"/>
-                                                <buttonConfiguration key="configuration" style="filled" title="4">
-                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="24"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="4" cornerStyle="dynamic">
+                                                    <backgroundConfiguration key="background" cornerRadius="35"/>
+                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="40"/>
+                                                    <color key="baseBackgroundColor" name="Color1"/>
                                                 </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="numberTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="8Ww-xq-cwg"/>
+                                                </connections>
                                             </button>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="18D-Xn-biS">
                                                 <rect key="frame" x="93.333333333333343" y="0.0" width="81.333333333333343" height="80.666666666666671"/>
                                                 <state key="normal" title="Button"/>
-                                                <buttonConfiguration key="configuration" style="filled" title="5">
-                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="24"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="5" cornerStyle="dynamic">
+                                                    <backgroundConfiguration key="background" cornerRadius="35"/>
+                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="40"/>
+                                                    <color key="baseBackgroundColor" name="Color1"/>
                                                 </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="numberTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="vFl-O7-dEa"/>
+                                                </connections>
                                             </button>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="x2l-LU-vta">
                                                 <rect key="frame" x="186.66666666666666" y="0.0" width="80.999999999999972" height="80.666666666666671"/>
                                                 <state key="normal" title="Button"/>
-                                                <buttonConfiguration key="configuration" style="filled" title="6">
-                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="24"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="6" cornerStyle="dynamic">
+                                                    <backgroundConfiguration key="background" cornerRadius="35"/>
+                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="40"/>
+                                                    <color key="baseBackgroundColor" name="Color1"/>
                                                 </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="numberTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Iir-H0-ixZ"/>
+                                                </connections>
                                             </button>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="8zJ-FX-MOj">
                                                 <rect key="frame" x="279.66666666666669" y="0.0" width="81.333333333333314" height="80.666666666666671"/>
                                                 <state key="normal" title="Button"/>
-                                                <buttonConfiguration key="configuration" style="filled" title="-">
-                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="24"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="−" cornerStyle="dynamic">
+                                                    <backgroundConfiguration key="background" cornerRadius="35"/>
+                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="48"/>
+                                                    <color key="baseBackgroundColor" name="Color2"/>
                                                 </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="operatorTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="8lx-hn-1Hr"/>
+                                                </connections>
                                             </button>
                                         </subviews>
                                         <constraints>
@@ -142,30 +203,50 @@
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="zAv-TP-BqU">
                                                 <rect key="frame" x="0.0" y="0.0" width="81.333333333333329" height="80.666666666666671"/>
                                                 <state key="normal" title="Button"/>
-                                                <buttonConfiguration key="configuration" style="filled" title="1">
-                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="24"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="1" cornerStyle="dynamic">
+                                                    <backgroundConfiguration key="background" cornerRadius="35"/>
+                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="40"/>
+                                                    <color key="baseBackgroundColor" name="Color1"/>
                                                 </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="numberTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Sbi-hl-aVV"/>
+                                                </connections>
                                             </button>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="1az-g4-Qot">
                                                 <rect key="frame" x="93.333333333333343" y="0.0" width="81.333333333333343" height="80.666666666666671"/>
                                                 <state key="normal" title="Button"/>
-                                                <buttonConfiguration key="configuration" style="filled" title="2">
-                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="24"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="2" cornerStyle="dynamic">
+                                                    <backgroundConfiguration key="background" cornerRadius="35"/>
+                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="40"/>
+                                                    <color key="baseBackgroundColor" name="Color1"/>
                                                 </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="numberTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="bni-8B-L47"/>
+                                                </connections>
                                             </button>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="0Vm-5f-Jdw">
                                                 <rect key="frame" x="186.66666666666666" y="0.0" width="80.999999999999972" height="80.666666666666671"/>
                                                 <state key="normal" title="Button"/>
-                                                <buttonConfiguration key="configuration" style="filled" title="3">
-                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="24"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="3" cornerStyle="dynamic">
+                                                    <backgroundConfiguration key="background" cornerRadius="35"/>
+                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="40"/>
+                                                    <color key="baseBackgroundColor" name="Color1"/>
                                                 </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="numberTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="TJE-28-kqt"/>
+                                                </connections>
                                             </button>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="N1d-HK-OKD">
                                                 <rect key="frame" x="279.66666666666669" y="0.0" width="81.333333333333314" height="80.666666666666671"/>
                                                 <state key="normal" title="Button"/>
-                                                <buttonConfiguration key="configuration" style="filled" title="+">
-                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="24"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="+" cornerStyle="dynamic">
+                                                    <backgroundConfiguration key="background" cornerRadius="35"/>
+                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="48"/>
+                                                    <color key="baseBackgroundColor" name="Color2"/>
                                                 </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="operatorTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="kgw-Zc-O1c"/>
+                                                </connections>
                                             </button>
                                         </subviews>
                                         <constraints>
@@ -175,12 +256,17 @@
                                     <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="WZr-a0-gog">
                                         <rect key="frame" x="0.0" y="366.33333333333337" width="361" height="80.666666666666686"/>
                                         <subviews>
-                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="KYc-8N-rVq">
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="leading" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="KYc-8N-rVq">
                                                 <rect key="frame" x="0.0" y="0.0" width="174.66666666666666" height="80.666666666666671"/>
                                                 <state key="normal" title="Button"/>
-                                                <buttonConfiguration key="configuration" style="filled" title="0">
-                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="24"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="   0" cornerStyle="dynamic">
+                                                    <backgroundConfiguration key="background" cornerRadius="35"/>
+                                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="40"/>
+                                                    <color key="baseBackgroundColor" name="Color1"/>
                                                 </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="numberTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="uTH-wy-XQW"/>
+                                                </connections>
                                             </button>
                                             <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="lIV-gs-U7Z">
                                                 <rect key="frame" x="186.66666666666663" y="0.0" width="174.33333333333337" height="80.666666666666671"/>
@@ -188,16 +274,26 @@
                                                     <button opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="249" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ErV-GC-KCR">
                                                         <rect key="frame" x="0.0" y="0.0" width="81" height="80.666666666666671"/>
                                                         <state key="normal" title="Button"/>
-                                                        <buttonConfiguration key="configuration" style="filled" title=",">
-                                                            <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="24"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="," cornerStyle="dynamic">
+                                                            <backgroundConfiguration key="background" cornerRadius="35"/>
+                                                            <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="40"/>
+                                                            <color key="baseBackgroundColor" name="Color1"/>
                                                         </buttonConfiguration>
+                                                        <connections>
+                                                            <action selector="numberTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="4e2-q1-Wtg"/>
+                                                        </connections>
                                                     </button>
                                                     <button opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="JI8-gL-xOm">
                                                         <rect key="frame" x="93.000000000000028" y="0.0" width="81.333333333333343" height="80.666666666666671"/>
                                                         <state key="normal" title="Button"/>
-                                                        <buttonConfiguration key="configuration" style="filled" title="=">
-                                                            <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="0.0"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="=" cornerStyle="dynamic">
+                                                            <backgroundConfiguration key="background" cornerRadius="35"/>
+                                                            <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="48"/>
+                                                            <color key="baseBackgroundColor" name="Color2"/>
                                                         </buttonConfiguration>
+                                                        <connections>
+                                                            <action selector="equalsTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="bFX-jk-y3w"/>
+                                                        </connections>
                                                     </button>
                                                 </subviews>
                                             </stackView>
@@ -220,6 +316,9 @@
                             <constraint firstItem="ZgZ-Vl-HL2" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="hXT-3W-eRh"/>
                         </constraints>
                     </view>
+                    <connections>
+                        <outlet property="resultLabel" destination="hKd-Jq-dnV" id="4W3-io-0bR"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
@@ -227,6 +326,15 @@
         </scene>
     </scenes>
     <resources>
+        <namedColor name="Color1">
+            <color red="0.21176470588235294" green="0.14901960784313725" blue="0.65098039215686276" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Color2">
+            <color red="1" green="0.20000000000000001" blue="0.12156862745098039" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Color3">
+            <color red="0.396078431372549" green="0.49411764705882355" blue="0.83137254901960789" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
         </systemColor>
