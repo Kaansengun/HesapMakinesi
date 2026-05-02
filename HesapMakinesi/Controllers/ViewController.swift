@@ -21,7 +21,7 @@ class ViewController: UIViewController {
     
     @IBAction func numberTapped(_ sender: UIButton) {
         
-        guard let buttonText = sender.titleLabel?.text else {   return } // early exit
+        guard let buttonText = sender.titleLabel?.text?.trimmingCharacters(in: .whitespaces) else { return } // early exit and trimming character in number (  0)
             
             if isTypingNumber {
                 // Add the new number to the end
@@ -108,10 +108,10 @@ class ViewController: UIViewController {
     // Helpers
     private func displayResult(_ value: Double) {
         if value.truncatingRemainder(dividingBy: 1) == 0 {
-            // Tam sayı (örn: 5.0) → "5" olarak göster
+            // // Display integers (5.0) as “5”
             resultLabel.text = String(Int(value))
         } else {
-            // Ondalıklı sayı (örn: 5.25) → "5.25" olarak göster
+            // Decimal number (5.25) → Display as “5.25”
             resultLabel.text = String(value)
         }
     }
