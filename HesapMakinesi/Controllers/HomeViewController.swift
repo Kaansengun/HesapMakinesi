@@ -7,10 +7,9 @@
 
 import UIKit
 
-class ViewController: UIViewController {
+class HomeViewController: UIViewController {
 
     @IBOutlet weak var resultLabel: UILabel!
-    
     
     // Properties
     private var currentNumber: Double = 0
@@ -87,12 +86,10 @@ class ViewController: UIViewController {
         resultLabel.text = "0"
     }
     
-    
     @IBAction func signTapped(_ sender: UIButton) {
         currentNumber = -currentNumber
         displayResult(currentNumber)
     }
-    
     
     @IBAction func percentTapped(_ sender: UIButton) {
         currentNumber = currentNumber / 100
@@ -104,7 +101,6 @@ class ViewController: UIViewController {
         // Do any additional setup after loading the view
     }
     
-    
     // Helpers
     private func displayResult(_ value: Double) {
         if value.truncatingRemainder(dividingBy: 1) == 0 {
@@ -115,7 +111,5 @@ class ViewController: UIViewController {
             resultLabel.text = String(value)
         }
     }
-
-
 }
 
